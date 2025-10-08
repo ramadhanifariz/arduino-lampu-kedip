@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Muhammad Fariz Ramadhani",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 87, "left": 9, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -22.8,
+      "left": 157.4,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -22.8,
+      "left": 119,
+      "attrs": { "color": "yellow" }
+    }
+  ],
+  "connections": [
+    [ "uno:GND.1", "led1:C", "black", [ "v0" ] ],
+    [ "uno:2", "led1:A", "red", [ "v-76.8", "h-15.1" ] ],
+    [ "uno:GND.1", "led2:C", "black", [ "v0" ] ],
+    [ "led2:A", "uno:3", "yellow", [ "v9.6", "h86.4" ] ]
+  ],
+  "dependencies": {}
+}
